@@ -1,15 +1,15 @@
 {
- "codigo": 7,
- "nome": "0.7.0",
- "novidades": "Gaia viva: carros voadores com porta que sobe e cabine por dentro, letreiros de néon, rua molhada, árvores volumosas e nível Leve para celular simples",
+ "codigo": 8,
+ "nome": "0.7.1",
+ "novidades": "Mãos no volante e pinheiros mais cheios e naturais",
  "android": {
-  "url": "https://raw.githubusercontent.com/fenixraze/ember4earths-versoes/main/Ember4Earths.apk?v=7",
-  "sha256": "f836ed6d2693c8b35ed585e1ac35940e65907e918399f8b06c8080760f9aa84e",
-  "bytes": 36280280
+  "url": "https://raw.githubusercontent.com/fenixraze/ember4earths-versoes/main/Ember4Earths.apk?v=8",
+  "sha256": "48b0225e85fa152ecbd1e6217df35334de7a63900ddcc5565900e479f197462e",
+  "bytes": 36284376
  },
  "windows": {
-  "url": "https://raw.githubusercontent.com/fenixraze/ember4earths-versoes/main/Ember4Earths-Instalador.exe?v=7",
-  "sha256": "3f6973e30edc85ecec29757d88be341cc28487c31011562eaaba1568151a7938",
-  "bytes": 35605329
+  "url": "https://raw.githubusercontent.com/fenixraze/ember4earths-versoes/main/Ember4Earths-Instalador.exe?v=8",
+  "sha256": "1f32be3ac404531be169d3944375fc2d74efb89617f5ce0b5fc01775446c8a9c",
+  "bytes": 35601479
  }
 }
