@@ -1,15 +1,15 @@
 {
- "codigo": 10,
- "nome": "0.7.3",
- "novidades": "Abra a cabine da nave e pilote. Agora o jogo se atualiza sozinho ao abrir",
+ "codigo": 11,
+ "nome": "0.8.0",
+ "novidades": "Carros amassam e derrubam postes, sete câmeras ao dirigir, fogo com volume e os planetas no buraco de minhoca",
  "android": {
-  "url": "https://raw.githubusercontent.com/fenixraze/ember4earths-versoes/main/Ember4Earths.apk?v=10",
-  "sha256": "5241185075a924feaed88193274a9842bff82876ecc6faa75dcbaf04083aee56",
-  "bytes": 36305021
+  "url": "https://raw.githubusercontent.com/fenixraze/ember4earths-versoes/main/Ember4Earths.apk?v=11",
+  "sha256": "819609a30fc75b85939ac36dfbd50d8fbcc06364a978a7812f83d9e3d1fee941",
+  "bytes": 36437400
  },
  "windows": {
-  "url": "https://raw.githubusercontent.com/fenixraze/ember4earths-versoes/main/Ember4Earths-Instalador.exe?v=10",
-  "sha256": "eb3149d8d839dd3d9e6e231af8b60df40c22c74b544f9b85f58a5bcfbb208d14",
-  "bytes": 35624650
+  "url": "https://raw.githubusercontent.com/fenixraze/ember4earths-versoes/main/Ember4Earths-Instalador.exe?v=11",
+  "sha256": "c2552f85e3b6570738a99dabe78348a6d68eef08bd39dbc69e708c4eaeb21459",
+  "bytes": 35753665
  }
 }
