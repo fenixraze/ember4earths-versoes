@@ -1,15 +1,15 @@
 {
- "codigo": 8,
- "nome": "0.7.1",
- "novidades": "Mãos no volante e pinheiros mais cheios e naturais",
+ "codigo": 9,
+ "nome": "0.7.2",
+ "novidades": "Motorista aparece no carro visto de fora",
  "android": {
-  "url": "https://raw.githubusercontent.com/fenixraze/ember4earths-versoes/main/Ember4Earths.apk?v=8",
-  "sha256": "48b0225e85fa152ecbd1e6217df35334de7a63900ddcc5565900e479f197462e",
+  "url": "https://raw.githubusercontent.com/fenixraze/ember4earths-versoes/main/Ember4Earths.apk?v=9",
+  "sha256": "33f7613add6c3938d05a53ed87bc9590ba3d7354f7956f06b279d894c38f5bdb",
   "bytes": 36284376
  },
  "windows": {
-  "url": "https://raw.githubusercontent.com/fenixraze/ember4earths-versoes/main/Ember4Earths-Instalador.exe?v=8",
-  "sha256": "1f32be3ac404531be169d3944375fc2d74efb89617f5ce0b5fc01775446c8a9c",
-  "bytes": 35601479
+  "url": "https://raw.githubusercontent.com/fenixraze/ember4earths-versoes/main/Ember4Earths-Instalador.exe?v=9",
+  "sha256": "84b51fa7bc0aedd43a9dd268cd54a882d7fd064d4a49b47df3e1d9f47275cb72",
+  "bytes": 35601150
  }
 }
