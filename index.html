@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ember4Earths</title>
+<meta name="description" content="Tiro em primeira e terceira pessoa em quatro universos. Grátis para Windows, Android e navegador.">
+<meta property="og:title" content="Ember4Earths">
+<meta property="og:description" content="Tiro em primeira e terceira pessoa em quatro universos. Grátis para Windows, Android e navegador.">
+<meta property="og:image" content="https://ember4earths.fenixraze.com/img/convite.webp">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#04070f">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" href="img/icone.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="img/icone-apple.png">
+<link rel="preload" as="font" type="font/woff2" href="img/forte.woff2" crossorigin>
+<style>
+@font-face{font-family:Forte;src:url(img/forte.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Texto;src:url(img/texto.woff2) format("woff2");font-display:swap}
+:root{color-scheme:dark;--noite:#04070f;--gelo:#e6edf8;--nevoa:#a9b7cf;--raio:#5aa9ff;--brasa:#ff8a2a}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;background:var(--noite);color:var(--gelo);font:17px/1.55 Texto,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Forte,system-ui,sans-serif;line-height:1.08;margin:0;text-wrap:balance}
+h2{font-size:clamp(30px,4.4vw,50px)}
+p{margin:0;max-width:62ch}
+a{color:inherit}
+img{display:block;max-width:100%}
+:focus-visible{outline:3px solid var(--raio);outline-offset:3px;border-radius:4px}
+.margem{padding-inline:max(5vw,16px,env(safe-area-inset-left,0px)) max(5vw,16px,env(safe-area-inset-right,0px))}
+
+.capa{position:relative;min-height:min(100svh,900px);display:flex;flex-direction:column;justify-content:space-between;isolation:isolate;overflow:hidden}
+.capa picture{position:absolute;inset:0 -6% 0 22%;z-index:-2}
+.capa picture img{width:100%;height:100%;object-fit:cover;object-position:50% 50%}
+.capa::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#04070f 22%,#04070f8c 36%,#04070f00 54%),linear-gradient(0deg,#04070f 0,#04070f00 26%)}
+nav{display:flex;align-items:center;gap:clamp(14px,3vw,34px);padding-block:18px}
+nav img{width:44px;height:44px;margin-right:auto}
+nav a{text-decoration:none;min-height:44px;display:inline-flex;align-items:center}
+nav a:hover{color:var(--raio)}
+.chamada{padding-bottom:clamp(36px,8vh,90px);max-width:720px}
+.chamada h1 img{width:min(480px,86vw);height:auto}
+.chamada p{margin:18px 0 26px;font-size:clamp(18px,1.7vw,21px);max-width:38ch}
+.botoes{display:flex;flex-wrap:wrap;gap:12px}
+.botao{display:flex;flex-direction:column;justify-content:center;min-height:62px;padding:9px 24px;text-decoration:none;font-family:Forte,system-ui,sans-serif;font-size:18px;line-height:1.2;
+ background:#0c1830e6;border:1px solid #38598c;clip-path:polygon(12px 0,100% 0,100% calc(100% - 12px),calc(100% - 12px) 100%,0 100%,0 12px);transition:background .15s}
+.botao small{font:14px/1.3 Texto,system-ui,sans-serif;color:var(--nevoa)}
+.botao:hover{background:#17305c}
+.botao.meu{order:-1;background:var(--brasa);border-color:var(--brasa);color:#1a0a02}
+.botao.meu small{color:#4a1f04}
+.botao.meu:hover{background:#ffa659}
+.chamada .nota{font-size:15px;color:var(--nevoa);margin:16px 0 0;max-width:none}
+
+.modos{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:4px;padding-block:4px}
+.modos article{position:relative;min-height:clamp(340px,38vw,560px);display:flex;align-items:flex-end;overflow:hidden;isolation:isolate}
+.modos article>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.modos article::after{content:"";position:absolute;inset:30% 0 0;background:linear-gradient(0deg,#04070ff2 8%,#04070f00);z-index:-1}
+.modos div{padding:24px max(5vw,16px) 28px}
+.modos article:nth-child(1),.modos article:nth-child(4){grid-column:span 7}
+.modos article:nth-child(2),.modos article:nth-child(3){grid-column:span 5}
+.modos article:nth-child(2) div,.modos article:nth-child(4) div{padding-left:28px}
+.modos article:nth-child(1) div,.modos article:nth-child(3) div{padding-right:28px}
+.modos h3{font-size:clamp(24px,2.5vw,34px);margin-bottom:6px}
+.modos p{max-width:46ch;color:#d3dded}
+
+.tem{padding-block:clamp(48px,7vw,96px);display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,5vw,80px)}
+.tem dl{margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px clamp(18px,3vw,44px)}
+.tem dt{font-family:Forte,system-ui,sans-serif;font-size:clamp(20px,1.8vw,25px);line-height:1.15;margin-bottom:4px}
+.tem dd{margin:0;color:var(--nevoa)}
+
+.instalar{background:#0a1a38;padding-block:clamp(48px,6vw,88px)}
+.colunas{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(28px,5vw,80px);margin-top:32px}
+.colunas h3{font-size:25px;margin-bottom:14px}
+ol{margin:0 0 24px;padding-left:1.3em}
+li{padding-left:.3em;margin-bottom:10px;max-width:56ch}
+li::marker{color:var(--raio);font-family:Forte,system-ui,sans-serif}
+.colunas .botao{align-items:flex-start;width:fit-content}
+footer{padding-block:34px;display:flex;flex-wrap:wrap;gap:8px 28px;color:var(--nevoa);font-size:15px}
+@media(max-width:860px){
+ .capa picture{inset:0 0 auto 0;height:56%}
+ .capa picture img{object-position:50% 100%}
+ .capa::after{background:linear-gradient(0deg,#04070f 45%,#04070f00 60%)}
+ .capa{min-height:min(100svh,860px)}
+ .botoes{flex-direction:column}
+ .modos article,.modos article:nth-child(n){grid-column:1/-1}
+ .modos article:nth-child(n) div{padding-inline:max(5vw,16px)}
+ .tem,.colunas{grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:480px){nav a.some{display:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.botao{transition:none}}
+</style>
+</head>
+<body>
+<header class="capa margem">
+ <picture><source media="(max-width:860px)" srcset="img/capa-celular.webp"><img src="img/capa.webp" alt="As seis raças do jogo em fila numa plataforma, com um planeta atrás" width="2200" height="1066" fetchpriority="high"></picture>
+ <nav><img src="img/icone.png" alt="" width="44" height="44"><a class="some" href="#modos">Modos</a><a href="#instalar">Como instalar</a><a href="jogar/">Jogar</a></nav>
+ <div class="chamada">
+  <h1><img src="img/logo.webp" alt="Ember4Earths" width="1040" height="230"></h1>
+  <p>Tiro em primeira e terceira pessoa. No meio da partida, o mapa troca de universo.</p>
+  <div class="botoes">
+   <a class="botao" data-para="windows" href="Ember4Earths-Instalador.exe" download>Baixar para Windows<small>Instalador, 34 MB</small></a>
+   <a class="botao" data-para="android" href="Ember4Earths.apk" download>Baixar para Android<small>APK, 35 MB</small></a>
+   <a class="botao" data-para="web" href="jogar/">Jogar no navegador<small>Sem instalar nada</small></a>
+  </div>
+  <p class="nota">Versão 0.4.0. Grátis. Por enquanto as partidas são contra bots.</p>
+ </div>
+</header>
+
+<main>
+<section class="modos" id="modos" aria-label="Modos e mapas">
+ <article><img src="img/vale.webp" alt="Jogador entre as árvores do Vale Derradeiro" width="1500" height="844" loading="lazy"><div><h3>Último Fôlego</h3><p>Doze caem de cápsula no Vale Derradeiro. O domo de ar encolhe para um lugar que ninguém sabe, e fora dele tudo pega fogo.</p></div></article>
+ <article><img src="img/colmeia.webp" alt="Ovos pintados dentro da nave viva" width="1500" height="844" loading="lazy"><div><h3>Confronto 4 contra 4</h3><p>Dentro de uma nave viva. Os ovos quebram, e a gosma cega, gruda ou faz você ver três de cada inimigo.</p></div></article>
+ <article><img src="img/colonia.webp" alt="Riacho e torre da Colônia Alvorada" width="1500" height="844" loading="lazy"><div><h3>Colônia Alvorada</h3><p>Riacho para se esconder, tirolesas, floresta e chuva sob o campo de força.</p></div></article>
+ <article><img src="img/espaco.webp" alt="Mini nave voando para um buraco de minhoca" width="1500" height="844" loading="lazy"><div><h3>Falcão</h3><p>Suba na mini nave, fure o domo e saia da atmosfera. O buraco de minhoca leva a outro planeta ou a outro tempo.</p></div></article>
+</section>
+
+<section class="tem margem">
+ <h2>Seis raças, uma arma na mão e o Éter na outra</h2>
+ <dl>
+  <div><dt>16 armas</dt><dd>De clássicas a de energia, com a munição no visor da própria arma.</dd></div>
+  <div><dt>Poderes da mão</dt><dd>Muro, garra, bolha, meteoro. Nenhum mata sozinho.</dd></div>
+  <div><dt>Granadas</dt><dd>Explosiva, clarão, fogo, tempo e a que teleporta você.</dd></div>
+  <div><dt>Templo secreto</dt><dd>Cavernas, enigmas e um poder místico para quem resolver.</dd></div>
+  <div><dt>Fuga do planeta</dt><dd>Junte os dados do vale, ligue o foguete e chegue antes do zero.</dd></div>
+  <div><dt>Leve de verdade</dt><dd>A imagem se ajusta sozinha para o jogo continuar fluido.</dd></div>
+ </dl>
+</section>
+
+<section class="instalar margem" id="instalar">
+ <h2>Como instalar</h2>
+ <div class="colunas">
+  <div><h3>Windows</h3>
+   <ol><li>Baixe e abra o instalador.</li><li>Se aparecer “O Windows protegeu o computador”, toque em Mais informações e depois em Executar assim mesmo. O aviso aparece porque o jogo é novo e ainda não tem certificado pago.</li><li>Siga as telas. O atalho fica na área de trabalho.</li></ol>
+   <a class="botao" href="Ember4Earths-Instalador.exe" download>Baixar para Windows<small>Windows 10 ou 11, 64 bits</small></a></div>
+  <div><h3>Android</h3>
+   <ol><li>Baixe o APK pelo navegador do celular e abra o arquivo.</li><li>Quando o Android perguntar, permita instalar apps desse navegador.</li><li>Toque em Instalar. Quando sair versão nova, o menu do jogo avisa.</li></ol>
+   <a class="botao" href="Ember4Earths.apk" download>Baixar para Android<small>Android 7 ou mais novo</small></a></div>
+ </div>
+</section>
+</main>
+<footer class="margem"><span>Ember4Earths, um jogo Fenixraze</span><span>Recomendado a partir de 14 anos</span></footer>
+<script>
+{
+ // Destaca o botão do aparelho de quem abriu. iPhone e Mac jogam no navegador.
+ const a = navigator.userAgent, qual = /Android/i.test(a) ? 'android' : /Windows/i.test(a) ? 'windows' : 'web';
+ document.querySelector(`[data-para=${qual}]`).classList.add('meu');
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,15 @@
+{
+ "codigo": 4,
+ "nome": "0.4.0",
+ "novidades": "Marca nova, ovos que quebram, naves, templo e jogo mais leve",
+ "android": {
+  "url": "https://raw.githubusercontent.com/fenixraze/ember4earths-versoes/main/Ember4Earths.apk?v=4",
+  "sha256": "eab7d8cdd74e2b7f2646d8c9874bfc1624e1172038fc1e088525f29da55e93d2",
+  "bytes": 36250696
+ },
+ "windows": {
+  "url": "https://raw.githubusercontent.com/fenixraze/ember4earths-versoes/main/Ember4Earths-Instalador.exe?v=4",
+  "sha256": "b0e4826fd307c44d85c9a937913b11fe2d17957532b34c8302e7ae71613e7629",
+  "bytes": 35631907
+ }
+}
