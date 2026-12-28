@@ -1,15 +1,15 @@
 {
- "codigo": 12,
- "nome": "0.9.0",
- "novidades": "Ruas com rodas e motos, moradores, praia, jardim, mapa da cidade, casas e lojas decoradas, elevador e batidas corrigidas",
+ "codigo": 13,
+ "nome": "0.10.0",
+ "novidades": "Muito mais fluido no celular, pessoas refeitas e Níveo com neve de verdade",
  "android": {
-  "url": "https://raw.githubusercontent.com/fenixraze/ember4earths-versoes/main/Ember4Earths.apk?v=12",
-  "sha256": "f6a3f2cbbe237a39b3270b013f1806f4641e00cc0b80d36ae27d52db0af71a1d",
-  "bytes": 36658002
+  "url": "https://raw.githubusercontent.com/fenixraze/ember4earths-versoes/main/Ember4Earths.apk?v=13",
+  "sha256": "a7f8106f11ca355705799fbcc47755fe49614bcb67192ca97358566a1b6eca36",
+  "bytes": 52754106
  },
  "windows": {
-  "url": "https://raw.githubusercontent.com/fenixraze/ember4earths-versoes/main/Ember4Earths-Instalador.exe?v=12",
-  "sha256": "58d4cb0ed338443f18c15d95da887b1b3a88ebe55c9de33d3aa51c5658c37e51",
-  "bytes": 35954293
+  "url": "https://raw.githubusercontent.com/fenixraze/ember4earths-versoes/main/Ember4Earths-Instalador.exe?v=13",
+  "sha256": "d1a2f3325162a589dd4521c39f0619940b2dca3e8ff5eef0dcce4db0cb912ab0",
+  "bytes": 35970179
  }
 }
