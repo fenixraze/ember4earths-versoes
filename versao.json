@@ -1,15 +1,15 @@
 {
- "codigo": 13,
- "nome": "0.10.0",
- "novidades": "Muito mais fluido no celular, pessoas refeitas e Níveo com neve de verdade",
+ "codigo": 14,
+ "nome": "0.11.0",
+ "novidades": "Acha sozinho a qualidade do seu aparelho, opção de 30 quadros e cidade mais leve",
  "android": {
-  "url": "https://raw.githubusercontent.com/fenixraze/ember4earths-versoes/main/Ember4Earths.apk?v=13",
-  "sha256": "a7f8106f11ca355705799fbcc47755fe49614bcb67192ca97358566a1b6eca36",
-  "bytes": 52754106
+  "url": "https://raw.githubusercontent.com/fenixraze/ember4earths-versoes/main/Ember4Earths.apk?v=14",
+  "sha256": "7da0c488a26ce5434c9a464716b741791bf6a773f8a4684f6401158fe2865c23",
+  "bytes": 52758355
  },
  "windows": {
-  "url": "https://raw.githubusercontent.com/fenixraze/ember4earths-versoes/main/Ember4Earths-Instalador.exe?v=13",
-  "sha256": "d1a2f3325162a589dd4521c39f0619940b2dca3e8ff5eef0dcce4db0cb912ab0",
-  "bytes": 35970179
+  "url": "https://raw.githubusercontent.com/fenixraze/ember4earths-versoes/main/Ember4Earths-Instalador.exe?v=14",
+  "sha256": "3c5dea962da297e75923fbeda130481df4971eab2e07dd750e0c7b81e196241c",
+  "bytes": 35976680
  }
 }
