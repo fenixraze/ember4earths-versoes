@@ -1,15 +1,15 @@
 {
- "codigo": 14,
- "nome": "0.11.0",
- "novidades": "Acha sozinho a qualidade do seu aparelho, opção de 30 quadros e cidade mais leve",
+ "codigo": 15,
+ "nome": "0.12.0",
+ "novidades": "Luz nova: sombra do sol em todo aparelho, sombra no pé de gente e carros e cor de cinema em cada planeta.",
  "android": {
-  "url": "https://raw.githubusercontent.com/fenixraze/ember4earths-versoes/main/Ember4Earths.apk?v=14",
-  "sha256": "7da0c488a26ce5434c9a464716b741791bf6a773f8a4684f6401158fe2865c23",
-  "bytes": 52758355
+  "url": "https://raw.githubusercontent.com/fenixraze/ember4earths-versoes/main/Ember4Earths.apk?v=15",
+  "sha256": "85b01175ba77712e695eaae622816ba46b2f3355e83bff8e5dcad1df1ead3901",
+  "bytes": 52783600
  },
  "windows": {
-  "url": "https://raw.githubusercontent.com/fenixraze/ember4earths-versoes/main/Ember4Earths-Instalador.exe?v=14",
-  "sha256": "3c5dea962da297e75923fbeda130481df4971eab2e07dd750e0c7b81e196241c",
-  "bytes": 35976680
+  "url": "https://raw.githubusercontent.com/fenixraze/ember4earths-versoes/main/Ember4Earths-Instalador.exe?v=15",
+  "sha256": "a412c7aeab00d613f1fe01fa66d05755c690f772c25c1c0ea624602fbc023bb2",
+  "bytes": 35994770
  }
 }
