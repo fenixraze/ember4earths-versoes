@@ -1,15 +1,15 @@
 {
- "codigo": 18,
- "nome": "0.15.0",
- "novidades": "Modelos HD: moradores, carros, vidros e árvores. No passado, carros comuns de época, com porta que abre para o lado.",
+ "codigo": 19,
+ "nome": "0.16.0",
+ "novidades": "Chegada filmada em cada mundo, câmera de quem foi eliminado, menus com fundo desfocado e web bem mais rápida para abrir",
  "android": {
-  "url": "https://raw.githubusercontent.com/fenixraze/ember4earths-versoes/main/Ember4Earths.apk?v=18",
-  "sha256": "183be94e9138a61c750e96d77344610bcc8481a0191b30c4653a8587bdc7efeb",
-  "bytes": 56557093
+  "url": "https://raw.githubusercontent.com/fenixraze/ember4earths-versoes/main/Ember4Earths.apk?v=19",
+  "sha256": "ee9bd9dd6d8599406ac9de3c75d341b93d8be26e2c1ef29bd0083344eae6ef30",
+  "bytes": 56573879
  },
  "windows": {
-  "url": "https://raw.githubusercontent.com/fenixraze/ember4earths-versoes/main/Ember4Earths-Instalador.exe?v=18",
-  "sha256": "6e42fdc6a015c8d5fa6a55e312020ac7efbe6df1501b8550e796fb04e9f4a74c",
-  "bytes": 36269856
+  "url": "https://raw.githubusercontent.com/fenixraze/ember4earths-versoes/main/Ember4Earths-Instalador.exe?v=19",
+  "sha256": "e9e8222cc2ba5d8ebf62490ca2fd01753374bca7e404a1d960fba17208fb5f4a",
+  "bytes": 36280311
  }
 }
