@@ -1,15 +1,15 @@
 {
- "codigo": 15,
- "nome": "0.12.0",
- "novidades": "Luz nova: sombra do sol em todo aparelho, sombra no pé de gente e carros e cor de cinema em cada planeta.",
+ "codigo": 16,
+ "nome": "0.13.0",
+ "novidades": "Fênix Quadros: mais fluidez em celular fraco. Corrige a sombra no pé das pessoas em mapas sem nave.",
  "android": {
-  "url": "https://raw.githubusercontent.com/fenixraze/ember4earths-versoes/main/Ember4Earths.apk?v=15",
-  "sha256": "85b01175ba77712e695eaae622816ba46b2f3355e83bff8e5dcad1df1ead3901",
-  "bytes": 52783600
+  "url": "https://raw.githubusercontent.com/fenixraze/ember4earths-versoes/main/Ember4Earths.apk?v=16",
+  "sha256": "0e903937168d6ad0b522d7c6253e0348680ea726bfbc6537a49fd9bd47e233d6",
+  "bytes": 52792040
  },
  "windows": {
-  "url": "https://raw.githubusercontent.com/fenixraze/ember4earths-versoes/main/Ember4Earths-Instalador.exe?v=15",
-  "sha256": "a412c7aeab00d613f1fe01fa66d05755c690f772c25c1c0ea624602fbc023bb2",
-  "bytes": 35994770
+  "url": "https://raw.githubusercontent.com/fenixraze/ember4earths-versoes/main/Ember4Earths-Instalador.exe?v=16",
+  "sha256": "33eaef59c80494f1c5ca82b0232c68efe3014387eef3fb9423383925218e151e",
+  "bytes": 36000437
  }
 }
