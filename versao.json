@@ -1,15 +1,15 @@
 {
- "codigo": 17,
- "nome": "0.14.0",
- "novidades": "Pés firmes no chão, corpo com peso, fim do quique nos degraus e pedestres que desviam de carro e parede.",
+ "codigo": 18,
+ "nome": "0.15.0",
+ "novidades": "Modelos HD: moradores, carros, vidros e árvores. No passado, carros comuns de época, com porta que abre para o lado.",
  "android": {
-  "url": "https://raw.githubusercontent.com/fenixraze/ember4earths-versoes/main/Ember4Earths.apk?v=17",
-  "sha256": "43c779d817f66adb4bf1b64f5b54cee815ceebfa67f5e7a7706a0df81bf0ca0a",
-  "bytes": 52759272
+  "url": "https://raw.githubusercontent.com/fenixraze/ember4earths-versoes/main/Ember4Earths.apk?v=18",
+  "sha256": "183be94e9138a61c750e96d77344610bcc8481a0191b30c4653a8587bdc7efeb",
+  "bytes": 56557093
  },
  "windows": {
-  "url": "https://raw.githubusercontent.com/fenixraze/ember4earths-versoes/main/Ember4Earths-Instalador.exe?v=17",
-  "sha256": "099e246bfd776559f4e48e15c46e7aceefe9c9f61309f0b10d9992fcf3408d12",
-  "bytes": 35970773
+  "url": "https://raw.githubusercontent.com/fenixraze/ember4earths-versoes/main/Ember4Earths-Instalador.exe?v=18",
+  "sha256": "6e42fdc6a015c8d5fa6a55e312020ac7efbe6df1501b8550e796fb04e9f4a74c",
+  "bytes": 36269856
  }
 }
