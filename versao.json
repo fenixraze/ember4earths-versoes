@@ -1,15 +1,15 @@
 {
- "codigo": 19,
- "nome": "0.16.0",
- "novidades": "Chegada filmada em cada mundo, câmera de quem foi eliminado, menus com fundo desfocado e web bem mais rápida para abrir",
+ "codigo": 20,
+ "nome": "0.16.1",
+ "novidades": "Caça aos bugs: motoristas à vista, trânsito que amassa, bots que pilotam naves e partículas redondas",
  "android": {
-  "url": "https://raw.githubusercontent.com/fenixraze/ember4earths-versoes/main/Ember4Earths.apk?v=19",
-  "sha256": "ee9bd9dd6d8599406ac9de3c75d341b93d8be26e2c1ef29bd0083344eae6ef30",
-  "bytes": 56573879
+  "url": "https://raw.githubusercontent.com/fenixraze/ember4earths-versoes/main/Ember4Earths.apk?v=20",
+  "sha256": "9ee82e1de97bc9700ce126deff511ba3b49f705cee935c401a94a893fc593dd1",
+  "bytes": 56582399
  },
  "windows": {
-  "url": "https://raw.githubusercontent.com/fenixraze/ember4earths-versoes/main/Ember4Earths-Instalador.exe?v=19",
-  "sha256": "e9e8222cc2ba5d8ebf62490ca2fd01753374bca7e404a1d960fba17208fb5f4a",
-  "bytes": 36280311
+  "url": "https://raw.githubusercontent.com/fenixraze/ember4earths-versoes/main/Ember4Earths-Instalador.exe?v=20",
+  "sha256": "3f8b6777315ef7a47cef87c74819aa43973a2fd9ff2293cf1edd101975029dc3",
+  "bytes": 36289567
  }
 }
