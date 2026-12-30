@@ -1,15 +1,15 @@
 {
- "codigo": 16,
- "nome": "0.13.0",
- "novidades": "Fênix Quadros: mais fluidez em celular fraco. Corrige a sombra no pé das pessoas em mapas sem nave.",
+ "codigo": 17,
+ "nome": "0.14.0",
+ "novidades": "Pés firmes no chão, corpo com peso, fim do quique nos degraus e pedestres que desviam de carro e parede.",
  "android": {
-  "url": "https://raw.githubusercontent.com/fenixraze/ember4earths-versoes/main/Ember4Earths.apk?v=16",
-  "sha256": "0e903937168d6ad0b522d7c6253e0348680ea726bfbc6537a49fd9bd47e233d6",
-  "bytes": 52792040
+  "url": "https://raw.githubusercontent.com/fenixraze/ember4earths-versoes/main/Ember4Earths.apk?v=17",
+  "sha256": "43c779d817f66adb4bf1b64f5b54cee815ceebfa67f5e7a7706a0df81bf0ca0a",
+  "bytes": 52759272
  },
  "windows": {
-  "url": "https://raw.githubusercontent.com/fenixraze/ember4earths-versoes/main/Ember4Earths-Instalador.exe?v=16",
-  "sha256": "33eaef59c80494f1c5ca82b0232c68efe3014387eef3fb9423383925218e151e",
-  "bytes": 36000437
+  "url": "https://raw.githubusercontent.com/fenixraze/ember4earths-versoes/main/Ember4Earths-Instalador.exe?v=17",
+  "sha256": "099e246bfd776559f4e48e15c46e7aceefe9c9f61309f0b10d9992fcf3408d12",
+  "bytes": 35970773
  }
 }
